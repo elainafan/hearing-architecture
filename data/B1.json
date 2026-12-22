@@ -1,0 +1,370 @@
+{
+  "id": "B1",
+  "name": "科隆大教堂",
+  "place": "德国 · 科隆",
+  "intro": "从广场上仰望，科隆大教堂的两座尖塔几乎一模一样。沿南塔的旋梯登高，途中会经过一间钟室。教堂的十二口钟，有八口悬在这里。",
+  "paths": [
+    {
+      "label": "左塔",
+      "track": 1,
+      "points": [
+        [
+          309,
+          1241
+        ],
+        [
+          318,
+          1024
+        ],
+        [
+          321,
+          853
+        ],
+        [
+          324,
+          644
+        ],
+        [
+          329,
+          469
+        ],
+        [
+          334,
+          324
+        ],
+        [
+          345,
+          153
+        ],
+        [
+          349,
+          57
+        ]
+      ]
+    },
+    {
+      "label": "中轴山墙",
+      "track": 5,
+      "points": [
+        [
+          512,
+          1391
+        ],
+        [
+          512,
+          1139
+        ],
+        [
+          512,
+          976
+        ],
+        [
+          512,
+          827
+        ],
+        [
+          512,
+          707
+        ],
+        [
+          512,
+          570
+        ]
+      ]
+    },
+    {
+      "label": "右塔",
+      "track": 1,
+      "points": [
+        [
+          714,
+          1247
+        ],
+        [
+          710,
+          1016
+        ],
+        [
+          703,
+          825
+        ],
+        [
+          698,
+          650
+        ],
+        [
+          693,
+          431
+        ],
+        [
+          689,
+          292
+        ],
+        [
+          678,
+          130
+        ],
+        [
+          673,
+          55
+        ]
+      ]
+    },
+    {
+      "label": "左尖拱窗",
+      "track": 2,
+      "points": [
+        [
+          266,
+          743
+        ],
+        [
+          267,
+          646
+        ],
+        [
+          276,
+          604
+        ],
+        [
+          302,
+          563
+        ],
+        [
+          332,
+          523
+        ],
+        [
+          362,
+          562
+        ],
+        [
+          389,
+          605
+        ],
+        [
+          398,
+          646
+        ],
+        [
+          398,
+          743
+        ]
+      ]
+    },
+    {
+      "label": "右尖拱窗",
+      "track": 2,
+      "points": [
+        [
+          622,
+          743
+        ],
+        [
+          622,
+          646
+        ],
+        [
+          633,
+          604
+        ],
+        [
+          659,
+          563
+        ],
+        [
+          687,
+          523
+        ],
+        [
+          716,
+          562
+        ],
+        [
+          741,
+          605
+        ],
+        [
+          751,
+          646
+        ],
+        [
+          751,
+          743
+        ]
+      ]
+    },
+    {
+      "label": "中门拱券",
+      "track": 4,
+      "points": [
+        [
+          410,
+          1390
+        ],
+        [
+          411,
+          1290
+        ],
+        [
+          427,
+          1255
+        ],
+        [
+          453,
+          1223
+        ],
+        [
+          512,
+          1181
+        ],
+        [
+          572,
+          1222
+        ],
+        [
+          597,
+          1254
+        ],
+        [
+          614,
+          1291
+        ],
+        [
+          615,
+          1390
+        ]
+      ]
+    },
+    {
+      "label": "石阶",
+      "track": 3,
+      "points": [
+        [
+          112,
+          1433
+        ],
+        [
+          310,
+          1433
+        ],
+        [
+          514,
+          1433
+        ],
+        [
+          714,
+          1433
+        ],
+        [
+          920,
+          1433
+        ]
+      ]
+    }
+  ],
+  "motion": [
+    [
+      0.0,
+      0
+    ],
+    [
+      6.9231,
+      2
+    ],
+    [
+      13.8462,
+      2
+    ],
+    [
+      20.7692,
+      0
+    ],
+    [
+      27.6923,
+      3
+    ],
+    [
+      34.6154,
+      4
+    ],
+    [
+      41.5385,
+      5
+    ],
+    [
+      48.4615,
+      1
+    ],
+    [
+      53.6538,
+      6
+    ]
+  ],
+  "motionEnd": 55.3846,
+  "rhythm": "3/4  ·  104 BPM",
+  "image": "art/B1.png",
+  "original": "art/B1-original.jpg",
+  "title": "双塔回旋",
+  "parts": [
+    [
+      0.0,
+      "双小号",
+      "两支小号一同起奏。大号奏第一拍，长号接上后两拍。"
+    ],
+    [
+      13.8462,
+      "复奏",
+      "小号重复开头的曲调，上低音号在下方奏出另一条旋律。"
+    ],
+    [
+      27.6923,
+      "单簧管主奏",
+      "单簧管接过主旋律，音符渐密。小号只在句尾应答。"
+    ],
+    [
+      41.5385,
+      "合奏",
+      "单簧管在长音间穿插短音，双小号在最后两小节重又响起。"
+    ]
+  ],
+  "credits": [
+    "<p>小号、单簧管、大号、长号　<a href=\"https://versilian-studios.com/vsco-community/\" target=\"_blank\" rel=\"noopener noreferrer\">VSCO 2 Community Edition</a>，Versilian Studios／Sam Gossner，<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC0 1.0</a>。使用真实长音与断奏多采样，包含部分断奏轮替，经过起音对齐、校音、包络和适量混响。</p>",
+    "<p>上低音号　Mark Reuter／abominable music 的免费 <a href=\"https://github.com/drmarkreuter/abominableInstruments/tree/main/Brassando\" target=\"_blank\" rel=\"noopener noreferrer\">Brassando</a> 音源，截取稳定单音、校音后循环并重塑起落。该免费音源未提供独立 CC 许可，本分享包仅含成品音乐。单采样与有限连奏处理仍有音色局限，可用 MIDI 换成自己的授权音源。双小号采用两条小号声部，音源为小号实录。</p>",
+    "<p>形式参考　<a href=\"https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/L%C3%A4ndler\" target=\"_blank\" rel=\"noopener noreferrer\">Grove 辞典·Ländler</a>。配器参考　<a href=\"https://www.volksmusik-niederbayern.de/wp-content/uploads/noten/dbm_Landshuter-Landler_Besetzungsblatt%2C-Partitur-und-Einzelstimmen.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">下巴伐利亚民间音乐·Landshuter Landler 配器说明</a>。《Der alte Peter》档案参考　<a href=\"https://www.lotz-verlag.de/Vox-Aufnahmebuch.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">VOX 录音目录（Kapelle Jais）</a>。</p>",
+    "<p>原摄影　Jorge Franganillo，<a href=\"https://commons.wikimedia.org/wiki/File:Cologne_Cathedral_front.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Cologne Cathedral front</a>，CC BY 2.0。AI 版清理前景游客、修正透视及补全局部，原图一并保留。</p>"
+  ],
+  "tracks": [
+    {
+      "name": "完整合奏",
+      "start": 0.0
+    },
+    {
+      "name": "双小号",
+      "start": 0.0
+    },
+    {
+      "name": "单簧管",
+      "start": 6.3527
+    },
+    {
+      "name": "大号",
+      "start": 0.0
+    },
+    {
+      "name": "长号后拍",
+      "start": 0.4969
+    },
+    {
+      "name": "上低音号",
+      "start": 0.0
+    }
+  ],
+  "idea": "科隆大教堂西立面的两座尖塔，一左一右，轮廓相近。《双塔回旋》用两支小号来写这对尖塔。旋律同时起落，音高时而相隔三度，时而相隔六度。",
+  "duration": 56.8846,
+  "size": [
+    1024,
+    1536
+  ],
+  "description": "坐标原点为展览图左上角。motion 的两列分别是开始秒数、从零计数的路径索引。paths.track 为建议试听的声部编号，0 表示无独立声部。曲式和视觉对应由创作者编排。motionEnd 表示描线结束的秒数，之后保留录音余响。"
+}

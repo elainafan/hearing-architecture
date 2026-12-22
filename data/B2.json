@@ -1,0 +1,305 @@
+{
+  "id": "B2",
+  "name": "凡尔赛宫镜厅",
+  "place": "法国 · 凡尔赛",
+  "intro": "国王与王后的居所之间，原有一座朝向花园的露台。后来，这里建起了镜厅。走在长廊里，两侧都有园景，一边在窗外，一边在镜中。",
+  "paths": [
+    {
+      "label": "右侧拱窗",
+      "track": 1,
+      "points": [
+        [
+          998,
+          825
+        ],
+        [
+          901,
+          909
+        ],
+        [
+          831,
+          964
+        ],
+        [
+          776,
+          1009
+        ],
+        [
+          742,
+          1039
+        ],
+        [
+          709,
+          1067
+        ],
+        [
+          685,
+          1091
+        ],
+        [
+          643,
+          1127
+        ],
+        [
+          601,
+          1164
+        ],
+        [
+          562,
+          1201
+        ]
+      ]
+    },
+    {
+      "label": "左侧镜拱",
+      "track": 3,
+      "points": [
+        [
+          450,
+          1201
+        ],
+        [
+          418,
+          1170
+        ],
+        [
+          372,
+          1130
+        ],
+        [
+          310,
+          1071
+        ],
+        [
+          268,
+          1037
+        ],
+        [
+          221,
+          999
+        ],
+        [
+          169,
+          956
+        ],
+        [
+          106,
+          906
+        ],
+        [
+          6,
+          826
+        ]
+      ]
+    },
+    {
+      "label": "中央吊灯",
+      "track": 3,
+      "points": [
+        [
+          510,
+          885
+        ],
+        [
+          510,
+          970
+        ],
+        [
+          508,
+          1100
+        ],
+        [
+          508,
+          1158
+        ],
+        [
+          508,
+          1206
+        ],
+        [
+          508,
+          1246
+        ]
+      ]
+    },
+    {
+      "label": "右列灯台",
+      "track": 4,
+      "points": [
+        [
+          986,
+          1262
+        ],
+        [
+          890,
+          1256
+        ],
+        [
+          798,
+          1252
+        ],
+        [
+          721,
+          1249
+        ],
+        [
+          650,
+          1248
+        ],
+        [
+          589,
+          1245
+        ]
+      ]
+    },
+    {
+      "label": "左侧柱列",
+      "track": 2,
+      "points": [
+        [
+          18,
+          1421
+        ],
+        [
+          111,
+          1388
+        ],
+        [
+          211,
+          1360
+        ],
+        [
+          284,
+          1337
+        ],
+        [
+          347,
+          1318
+        ],
+        [
+          400,
+          1301
+        ],
+        [
+          433,
+          1286
+        ]
+      ]
+    }
+  ],
+  "motion": [
+    [
+      0,
+      0
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      16,
+      0
+    ],
+    [
+      24,
+      4
+    ],
+    [
+      32,
+      0
+    ],
+    [
+      40,
+      2
+    ],
+    [
+      44,
+      3
+    ],
+    [
+      48,
+      0
+    ],
+    [
+      52,
+      1
+    ]
+  ],
+  "rhythm": "2/2  ·  60 BPM",
+  "image": "art/B2.png",
+  "original": "art/B2-original.jpg",
+  "refImage": "art/B2-ref.jpg",
+  "title": "田园回廊",
+  "parts": [
+    [
+      0.0,
+      "镜厅主题",
+      "羽管键琴以双音奏出主题，长笛只在句尾露面。"
+    ],
+    [
+      8.0,
+      "长笛主奏",
+      "长笛接过旋律，羽管键琴退到伴奏的位置。"
+    ],
+    [
+      16.0,
+      "第一次重现",
+      "开头的双音再次响起，长笛只陪着奏了前半句。"
+    ],
+    [
+      24.0,
+      "低音延长",
+      "维奥尔琴长久地停在一个音上，衬出清脆的拨弦声。"
+    ],
+    [
+      32.0,
+      "第二次重现",
+      "这一次，长笛等到后半句才与羽管键琴合奏。"
+    ],
+    [
+      40.0,
+      "上行",
+      "两件乐器的音区一同升高，长笛在句末轻轻一颤。"
+    ],
+    [
+      48.0,
+      "最后一次重现",
+      "长笛与羽管键琴合奏完整的主题，双音在结尾处拉开。"
+    ]
+  ],
+  "credits": [
+    "<p>法国羽管键琴　Versilian Studios／Sam Gossner，<a href=\"https://github.com/sgossner/VCSL/tree/master/Chordophones/Zithers/Harpsichord%2C%20French\" target=\"_blank\" rel=\"noopener noreferrer\">VCSL · French Harpsichord</a>，<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC0 1.0</a>，保留真实拨弦起音与自然衰减。维奥尔琴、Traverso 历史长笛与巴松管　Musica Poetica 编整的 <a href=\"https://musical-artifacts.com/artifacts/2759\" target=\"_blank\" rel=\"noopener noreferrer\">Collegium Musicum MIDI</a>，<a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 3.0</a>。其中许多录音源自牛津大学 <a href=\"https://www.bate.ox.ac.uk/soundfonts\" target=\"_blank\" rel=\"noopener noreferrer\">Bate Collection</a> 历史乐器音色计划。</p>",
+    "<p>本版从真实采样重新测音、截取稳定音身、校音并匹配循环，再制作起落包络与短室内混响。统一采用 A = 415 Hz 与等分音程作为本次编配选择。历史地区、乐器与时期的音高和律制并不只有这一种。旧采样的有限技法与循环仍有局限，未加载商业古乐音源。MIDI 已写入 A415 调音，若换用已设 A415 的插件，应去掉 MIDI 静态弯音，避免重复降调。</p>",
+    "<p>参考　<a href=\"https://s9.imslp.org/files/imglnks/usimg/9/9d/IMSLP128588-WIMA.4029-Couperin_6eO_01_Les_Moissonneurs.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">库普兰《Les Moissonneurs》谱面</a>。<a href=\"https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67440\" target=\"_blank\" rel=\"noopener noreferrer\">Hyperion · 第六组曲作品说明</a>。参考曲与本作的具体长度、旋律和配器分别保留。</p>",
+    "<p>图片　Christian Quest，<a href=\"https://commons.wikimedia.org/wiki/File:Chateau_de_Versailles_-_Galerie_des_Glaces.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Chateau de Versailles – Galerie des Glaces</a>。Myrabella，<a href=\"https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">镜厅空景参考</a>。两张实拍均为 CC BY-SA 3.0。AI 版清理游客及镜中倒影、校正透视并补全局部，沿用 CC BY-SA 3.0。</p>"
+  ],
+  "tracks": [
+    {
+      "name": "完整合奏",
+      "start": 0.0
+    },
+    {
+      "name": "羽管键琴",
+      "start": 0.0
+    },
+    {
+      "name": "维奥尔琴",
+      "start": 0.0
+    },
+    {
+      "name": "巴洛克长笛",
+      "start": 5.92
+    },
+    {
+      "name": "巴松管",
+      "start": 0.0
+    }
+  ],
+  "idea": "镜中的长窗与对面的长窗一一相对。《田园回廊》里，羽管键琴四次奏出相同的主题。每次重奏，长笛都换一个地方加入，听到的便是同一段旋律的几种面貌。",
+  "duration": 57.5,
+  "size": [
+    1024,
+    1536
+  ],
+  "description": "坐标原点为展览图左上角。motion 的两列分别是开始秒数、从零计数的路径索引。paths.track 为建议试听的声部编号，0 表示无独立声部。曲式和视觉对应由创作者编排。"
+}

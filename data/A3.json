@@ -1,0 +1,350 @@
+{
+  "id": "A3",
+  "name": "太和殿",
+  "place": "北京 · 故宫",
+  "intro": "清代大朝会上，皇帝升座，太和殿檐下奏起中和韶乐。群臣行礼时，丹陛大乐从广场对面的太和门传来。",
+  "paths": [
+    {
+      "label": "中轴石阶",
+      "track": 1,
+      "points": [
+        [
+          766,
+          918
+        ],
+        [
+          766,
+          846
+        ],
+        [
+          766,
+          772
+        ],
+        [
+          766,
+          698
+        ],
+        [
+          766,
+          629
+        ],
+        [
+          766,
+          574
+        ],
+        [
+          766,
+          510
+        ],
+        [
+          766,
+          450
+        ]
+      ]
+    },
+    {
+      "label": "前柱",
+      "track": 3,
+      "points": [
+        [
+          149,
+          409
+        ],
+        [
+          222,
+          409
+        ],
+        [
+          342,
+          409
+        ],
+        [
+          463,
+          409
+        ],
+        [
+          569,
+          409
+        ],
+        [
+          685,
+          417
+        ],
+        [
+          851,
+          417
+        ],
+        [
+          964,
+          409
+        ],
+        [
+          1074,
+          409
+        ],
+        [
+          1190,
+          409
+        ],
+        [
+          1310,
+          409
+        ],
+        [
+          1394,
+          409
+        ]
+      ]
+    },
+    {
+      "label": "下檐",
+      "track": 4,
+      "points": [
+        [
+          51,
+          321
+        ],
+        [
+          148,
+          331
+        ],
+        [
+          377,
+          333
+        ],
+        [
+          560,
+          334
+        ],
+        [
+          771,
+          335
+        ],
+        [
+          995,
+          335
+        ],
+        [
+          1190,
+          334
+        ],
+        [
+          1396,
+          334
+        ],
+        [
+          1482,
+          322
+        ]
+      ]
+    },
+    {
+      "label": "上檐",
+      "track": 5,
+      "points": [
+        [
+          151,
+          220
+        ],
+        [
+          210,
+          231
+        ],
+        [
+          429,
+          234
+        ],
+        [
+          768,
+          236
+        ],
+        [
+          1093,
+          235
+        ],
+        [
+          1310,
+          232
+        ],
+        [
+          1384,
+          223
+        ]
+      ]
+    },
+    {
+      "label": "左御道",
+      "track": 3,
+      "points": [
+        [
+          325,
+          893
+        ],
+        [
+          414,
+          755
+        ],
+        [
+          502,
+          620
+        ],
+        [
+          620,
+          467
+        ]
+      ]
+    },
+    {
+      "label": "右御道",
+      "track": 3,
+      "points": [
+        [
+          1210,
+          893
+        ],
+        [
+          1125,
+          755
+        ],
+        [
+          1031,
+          620
+        ],
+        [
+          918,
+          467
+        ]
+      ]
+    },
+    {
+      "label": "正脊",
+      "track": 2,
+      "points": [
+        [
+          490,
+          90
+        ],
+        [
+          770,
+          92
+        ],
+        [
+          1049,
+          91
+        ]
+      ]
+    }
+  ],
+  "motion": [
+    [
+      0,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      18,
+      5
+    ],
+    [
+      24,
+      1
+    ],
+    [
+      30,
+      2
+    ],
+    [
+      36,
+      0
+    ],
+    [
+      42,
+      3
+    ],
+    [
+      48,
+      6
+    ],
+    [
+      54,
+      2
+    ]
+  ],
+  "rhythm": "4/4  ·  80 BPM",
+  "image": "art/A3.png",
+  "original": "art/A3-original.jpg",
+  "title": "丹陛行仪",
+  "parts": [
+    [
+      0.0,
+      "起步",
+      "大鼓每拍一击，第一拍和第三拍敲得重些。"
+    ],
+    [
+      12.0,
+      "连奏",
+      "竹笛把几个短音连成一句，笙随之换了和音。"
+    ],
+    [
+      24.0,
+      "锣声",
+      "两种锣声交替出现，一种余音绵长，另一种戛然而止。"
+    ],
+    [
+      36.0,
+      "登阶",
+      "竹笛在高处略一回转，笙以三个音作答。"
+    ],
+    [
+      48.0,
+      "礼成",
+      "竹笛又吹起最初的曲调，最后一个音与锣声相合。"
+    ]
+  ],
+  "credits": [
+    "<p>本版采用开放采样，未加载 Ample China TP、Native Instruments East Asia 等商业库。大鼓实际为花盆鼓（大鼓类）实录，并非单独录制的建鼓。金属轨使用大锣移调近似方响／云锣色彩，并非这两件乐器的专用实录。桶鼓与木块为实录单击。笛、笙从单音片段重建采样音色，笙长音经相位匹配循环。处理包含截取、校音、移调、包络、滤波与混响。短吐／连奏感及锣的明暗／制音由处理模拟，并非新录制的专用技法采样。没有引用源录音的旋律或节奏。</p>",
+    "<p>CC0打击乐　sazanami12，<a href=\"https://freesound.org/people/sazanami12/packs/45781/\" target=\"_blank\" rel=\"noopener noreferrer\">Chinese Bass Drum Dagu Oneshots</a>。airtaxi，<a href=\"https://freesound.org/people/airtaxi/sounds/76886/\" target=\"_blank\" rel=\"noopener noreferrer\">Gong.wav</a>。hollandm，<a href=\"https://freesound.org/people/hollandm/sounds/692828/\" target=\"_blank\" rel=\"noopener noreferrer\">Woodblock-soft.wav</a>。HenKonen，<a href=\"https://freesound.org/people/HenKonen/sounds/700841/\" target=\"_blank\" rel=\"noopener noreferrer\">Tom hi mf.wav</a>与<a href=\"https://freesound.org/people/HenKonen/sounds/700831/\" target=\"_blank\" rel=\"noopener noreferrer\">Tom floor f.wav</a>。许可　<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC0 1.0</a>。</p>",
+    "<p>笛、笙　Zhen Li、Hao Zhou、Shusong Xing、Binhui Wang，<a href=\"https://zenodo.org/records/8012071\" target=\"_blank\" rel=\"noopener noreferrer\">FolkMusic (2023)</a>，<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>。原摄影　Perry Li，<a href=\"https://commons.wikimedia.org/wiki/File:2015-03-15_Hall_of_Supreme_Harmony_(Forbidden_City).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Hall of Supreme Harmony (2015)</a>，<a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 2.0</a>。AI版清理游客与遮挡物，修改图沿用CC BY-SA 2.0，原图保留。</p>",
+    "<p>文化参考　<a href=\"https://www.dpm.org.cn/Uploads/File/2018/11/01/u5bdaa95d75d41.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">故宫博物院·明代宫廷音乐研究</a>。<a href=\"https://www.dpm.org.cn/show/226060.html\" target=\"_blank\" rel=\"noopener noreferrer\">故宫博物院·皇朝礼乐展</a>。</p>"
+  ],
+  "tracks": [
+    {
+      "name": "完整合奏",
+      "start": 0.0
+    },
+    {
+      "name": "大鼓",
+      "start": 0.0
+    },
+    {
+      "name": "金属锣",
+      "start": 0.0
+    },
+    {
+      "name": "桶鼓与木击",
+      "start": 0.0
+    },
+    {
+      "name": "竹笛",
+      "start": 0.0
+    },
+    {
+      "name": "笙",
+      "start": 0.0
+    }
+  ],
+  "idea": "太和殿前的石阶分列在御路两旁。《丹陛行仪》取大鼓一重一轻的节奏，写人拾级而上的步履。鼓声始终如一。与它相伴的笛曲只有两小节，前后出现了十次。",
+  "duration": 60.0,
+  "size": [
+    1536,
+    1024
+  ],
+  "description": "坐标原点为展览图左上角。motion 的两列分别是开始秒数、从零计数的路径索引。paths.track 为建议试听的声部编号，0 表示无独立声部。曲式和视觉对应由创作者编排。"
+}

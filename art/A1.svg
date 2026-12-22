@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" stroke="#40584e" stroke-width="5" fill="none">
+<defs><g id="storey"><path d="M-135 0 Q-106 23 -82 12 L0 -29 82 12 Q106 23 135 0 L102 27 H-102Z M-91 27V73 H91V27 M-50 27V73 M0 27V73 M50 27V73"/></g></defs>
+<path d="M300 8V48 M286 26H314 M139 397H461"/>
+<use href="#storey" transform="translate(300 64) scale(.67)"/><use href="#storey" transform="translate(300 115) scale(.75)"/><use href="#storey" transform="translate(300 170) scale(.86)"/><use href="#storey" transform="translate(300 232) scale(.96)"/><use href="#storey" transform="translate(300 300) scale(1.1)"/><path d="M145 342Q300 381 455 342 L427 365H173Z"/>
+</svg>

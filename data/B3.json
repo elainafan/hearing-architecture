@@ -1,0 +1,312 @@
+{
+  "id": "B3",
+  "name": "维也纳金色大厅",
+  "place": "奥地利 · 维也纳",
+  "intro": "许多人在初次踏进金色大厅之前，就已听过这里的声音。每年元旦，维也纳爱乐乐团的新年音乐会都从这座大厅向世界各地转播。",
+  "paths": [
+    {
+      "label": "左墙女像柱",
+      "track": 3,
+      "points": [
+        [
+          78,
+          706
+        ],
+        [
+          162,
+          721
+        ],
+        [
+          232,
+          737
+        ]
+      ]
+    },
+    {
+      "label": "右墙女像柱",
+      "track": 3,
+      "points": [
+        [
+          1214,
+          737
+        ],
+        [
+          1285,
+          721
+        ],
+        [
+          1378,
+          706
+        ]
+      ]
+    },
+    {
+      "label": "左侧楼座",
+      "track": 2,
+      "points": [
+        [
+          2,
+          462
+        ],
+        [
+          121,
+          503
+        ],
+        [
+          288,
+          562
+        ],
+        [
+          461,
+          623
+        ],
+        [
+          526,
+          643
+        ]
+      ]
+    },
+    {
+      "label": "右侧楼座",
+      "track": 5,
+      "points": [
+        [
+          916,
+          643
+        ],
+        [
+          996,
+          617
+        ],
+        [
+          1147,
+          563
+        ],
+        [
+          1316,
+          513
+        ],
+        [
+          1447,
+          463
+        ]
+      ]
+    },
+    {
+      "label": "管风琴立面",
+      "track": 1,
+      "points": [
+        [
+          489,
+          414
+        ],
+        [
+          593,
+          414
+        ],
+        [
+          659,
+          414
+        ],
+        [
+          727,
+          414
+        ],
+        [
+          794,
+          414
+        ],
+        [
+          866,
+          414
+        ],
+        [
+          960,
+          414
+        ]
+      ]
+    },
+    {
+      "label": "吊灯",
+      "track": 4,
+      "points": [
+        [
+          261,
+          117
+        ],
+        [
+          424,
+          353
+        ],
+        [
+          720,
+          186
+        ],
+        [
+          1016,
+          353
+        ],
+        [
+          1182,
+          117
+        ]
+      ]
+    },
+    {
+      "label": "舞台",
+      "track": 1,
+      "points": [
+        [
+          458,
+          846
+        ],
+        [
+          608,
+          846
+        ],
+        [
+          725,
+          846
+        ],
+        [
+          848,
+          846
+        ],
+        [
+          992,
+          846
+        ]
+      ]
+    }
+  ],
+  "motion": [
+    [
+      0,
+      2
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      15,
+      3
+    ],
+    [
+      20,
+      5
+    ],
+    [
+      25,
+      4
+    ],
+    [
+      30,
+      2
+    ],
+    [
+      35,
+      3
+    ],
+    [
+      40,
+      5
+    ],
+    [
+      45,
+      0
+    ],
+    [
+      50,
+      1
+    ],
+    [
+      55,
+      6
+    ]
+  ],
+  "rhythm": "3/4  ·  144 BPM",
+  "image": "art/B3.png",
+  "original": "art/B3-original.jpg",
+  "title": "金厅流光",
+  "parts": [
+    [
+      0.0,
+      "引子",
+      "圆号吹出长音，小提琴从中引出一小段上行的旋律。"
+    ],
+    [
+      5.0,
+      "圆舞曲",
+      "大提琴由拉弓转为拨弦，小提琴奏出第一段舞曲。"
+    ],
+    [
+      15.0,
+      "弦乐与木管",
+      "单簧管与小提琴奏出相同的音，长笛在高处接应。"
+    ],
+    [
+      25.0,
+      "大提琴的旋律",
+      "圆号接手伴奏，大提琴拉出一段舒展的长句。"
+    ],
+    [
+      35.0,
+      "单簧管与长笛",
+      "右侧楼座亮起时，听一听单簧管。四小节后，光点移到吊灯上，长笛在高处接了过来。"
+    ],
+    [
+      45.0,
+      "舞曲重现",
+      "几把小提琴加入独奏声部，开头的曲调听来更饱满了。"
+    ],
+    [
+      55.0,
+      "尾声",
+      "主题只留下几个短句。圆号和大提琴的低音一直延续到最后。"
+    ]
+  ],
+  "credits": [
+    "<p>本版使用 <a href=\"https://versilian-studios.com/vsco-community/\" target=\"_blank\" rel=\"noopener noreferrer\">VSCO 2 Community Edition</a> 的真实乐器采样　Versilian Studios／Sam Gossner，并致谢原库相关录音贡献者及 Ivy Audio／Simon Dalzell。<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC0 1.0</a>。小提琴为独奏采样，末段轻叠小提琴组。大提琴使用小型大提琴组的弓奏与真实拨奏采样，圆号、长笛、单簧管为相应乐器录音。</p>",
+    "<p>处理包括测音与校音、起音对齐、近邻移调、有限幅度均衡、衔接包络与混响。保留自然弓感、揉弦和气息。连奏感由采样衔接模拟，当前库没有为本曲加载专用真实连奏转音。空间为自制短厅堂混响，并非金色大厅的实测脉冲。保持五组配器，大提琴弓奏与拨奏在 MIDI 内可分开编辑。</p>",
+    "<p>风格参考　<a href=\"https://www.orchplaymusic.com/system/scores/StraussJ_Danube_Intro-Walz1-2%281-109%29_ORCH-preview.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">《蓝色多瑙河》引子与圆舞曲配器谱例</a>。<a href=\"https://www.mcgill.ca/music/channels/news/maestro-alexis-hauser-things-viennese-interview-montreal-gazette-256643\" target=\"_blank\" rel=\"noopener noreferrer\">McGill · 维也纳圆舞曲节奏访谈</a>。本作是原创五组缩编，未采用参考录音的旋律或音频片段。</p>",
+    "<p>图片　Photo by CEphoto, Uwe Aranas，<a href=\"https://commons.wikimedia.org/wiki/File:Vienna_Austria_Golden-Hall-of-Musikverein-01.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Vienna Austria Golden-Hall-of-Musikverein-01</a>，CC BY-SA 3.0。AI 版清理临时花饰及设备、校正透视并补全部分遮挡，沿用相同许可，原图保留。</p>"
+  ],
+  "tracks": [
+    {
+      "name": "完整合奏",
+      "start": 0.0
+    },
+    {
+      "name": "小提琴",
+      "start": 0.0
+    },
+    {
+      "name": "圆号",
+      "start": 0.0
+    },
+    {
+      "name": "大提琴",
+      "start": 0.0
+    },
+    {
+      "name": "长笛",
+      "start": 2.42
+    },
+    {
+      "name": "单簧管",
+      "start": 11.17
+    }
+  ],
+  "idea": "沿着金色大厅两侧的楼座，女像柱一尊接着一尊。《金厅流光》把这份规整写进圆舞曲的伴奏。三拍之间又有细微的错落，第二拍来得稍早，第三拍略迟。",
+  "duration": 61.6,
+  "size": [
+    1448,
+    1086
+  ],
+  "description": "坐标原点为展览图左上角。motion 的两列分别是开始秒数、从零计数的路径索引。paths.track 为建议试听的声部编号，0 表示无独立声部。曲式和视觉对应由创作者编排。"
+}

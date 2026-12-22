@@ -1,0 +1,56 @@
+听见建筑 · 素材署名
+
+A1  应县木塔《晋北回声》
+音乐以开放采样制作，摇指、轮奏与部分连奏效果由采样模拟。晋北风格参考　河曲民歌（https://www.ihchina.cn/project_details/12409.html）。
+图片　Gisling，原图来源（https://commons.wikimedia.org/wiki/File:The_Fugong_Temple_Wooden_Pagoda.jpg），CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。AI 修图进行了清理、补全与透视调整，沿用同一许可。
+竹笛、唢呐、笙、中阮音色改编自 Zhen Li、Hao Zhou、Shusong Xing、Binhui Wang（2023），China traditional music instrument dataset / FolkMusic（https://doi.org/10.5281/zenodo.8012071），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），经单音切片、调音、循环与表情处理。古筝　Pufermufin／XSXB。鼓　sazanami12。钹　HenKonen（CC0）。
+
+A2  祈年殿《圜檐祈和》
+古琴、竹笛、埙与古筝均使用开放授权的真实录音单音。古筝替换了上一版的建模瑟音色。摇指通过单音切片交替触发、力度变化与包络模拟，并非独立录制的摇指奏法。编钟与石磬仍是各自独立的建模近似音色。没有加载商业付费音源。
+古琴、竹笛　Zhen Li、Hao Zhou、Shusong Xing、Binhui Wang，FolkMusic (2023)（https://zenodo.org/records/8012071），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。埙　franeknflute，Xun Sample.wav（https://freesound.org/people/franeknflute/sounds/200419/），CC BY 4.0。古筝　Pufermufin，LOVELY CHINESE GUZHENG PLUCKED.wav（https://freesound.org/people/Pufermufin/sounds/396868/），CC0（https://creativecommons.org/publicdomain/zero/1.0/）。采用XSXB切出的单音片段，选取较干净的拨弦后校音、移调，并做谐波滤波以减少邻弦残响。处理包括截取、校音、相位匹配循环、包络、轮拨与混响。未引用源录音旋律。
+原摄影　Bernhard Wintersperger，Hall of Prayer for Good Harvests 2013（https://commons.wikimedia.org/wiki/File:Hall_of_Prayer_for_Good_Harvests_2013.jpg），CC BY 2.0（https://creativecommons.org/licenses/by/2.0/）。AI版清理游客等干扰物，原图保留。文化参考　中和韶乐（https://www.dpm.org.cn/lemmas/241112.html）、天坛神乐署中和韶乐（https://www.ihchina.cn/project_details/23466/）。
+
+A3  太和殿《丹陛行仪》
+本版采用开放采样，未加载 Ample China TP、Native Instruments East Asia 等商业库。大鼓实际为花盆鼓（大鼓类）实录，并非单独录制的建鼓。金属轨使用大锣移调近似方响／云锣色彩，并非这两件乐器的专用实录。桶鼓与木块为实录单击。笛、笙从单音片段重建采样音色，笙长音经相位匹配循环。处理包含截取、校音、移调、包络、滤波与混响。短吐／连奏感及锣的明暗／制音由处理模拟，并非新录制的专用技法采样。没有引用源录音的旋律或节奏。
+CC0打击乐　sazanami12，Chinese Bass Drum Dagu Oneshots（https://freesound.org/people/sazanami12/packs/45781/）。airtaxi，Gong.wav（https://freesound.org/people/airtaxi/sounds/76886/）。hollandm，Woodblock-soft.wav（https://freesound.org/people/hollandm/sounds/692828/）。HenKonen，Tom hi mf.wav（https://freesound.org/people/HenKonen/sounds/700841/）与Tom floor f.wav（https://freesound.org/people/HenKonen/sounds/700831/）。许可　CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。
+笛、笙　Zhen Li、Hao Zhou、Shusong Xing、Binhui Wang，FolkMusic (2023)（https://zenodo.org/records/8012071），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。原摄影　Perry Li，Hall of Supreme Harmony (2015)（https://commons.wikimedia.org/wiki/File:2015-03-15_Hall_of_Supreme_Harmony_(Forbidden_City).jpg），CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/）。AI版清理游客与遮挡物，修改图沿用CC BY-SA 2.0，原图保留。
+文化参考　故宫博物院·明代宫廷音乐研究（https://www.dpm.org.cn/Uploads/File/2018/11/01/u5bdaa95d75d41.pdf）。故宫博物院·皇朝礼乐展（https://www.dpm.org.cn/show/226060.html）。
+
+B1  科隆大教堂《双塔回旋》
+小号、单簧管、大号、长号　VSCO 2 Community Edition（https://versilian-studios.com/vsco-community/），Versilian Studios／Sam Gossner，CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。使用真实长音与断奏多采样，包含部分断奏轮替，经过起音对齐、校音、包络和适量混响。
+上低音号　Mark Reuter／abominable music 的免费 Brassando（https://github.com/drmarkreuter/abominableInstruments/tree/main/Brassando） 音源，截取稳定单音、校音后循环并重塑起落。该免费音源未提供独立 CC 许可，本分享包仅含成品音乐。单采样与有限连奏处理仍有音色局限，可用 MIDI 换成自己的授权音源。双小号采用两条小号声部，音源为小号实录。
+形式参考　Grove 辞典·Ländler（https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/L%C3%A4ndler）。配器参考　下巴伐利亚民间音乐·Landshuter Landler 配器说明（https://www.volksmusik-niederbayern.de/wp-content/uploads/noten/dbm_Landshuter-Landler_Besetzungsblatt%2C-Partitur-und-Einzelstimmen.pdf）。《Der alte Peter》档案参考　VOX 录音目录（Kapelle Jais）（https://www.lotz-verlag.de/Vox-Aufnahmebuch.pdf）。
+原摄影　Jorge Franganillo，Cologne Cathedral front（https://commons.wikimedia.org/wiki/File:Cologne_Cathedral_front.jpg），CC BY 2.0。AI 版清理前景游客、修正透视及补全局部，原图一并保留。
+
+B2  凡尔赛宫镜厅《田园回廊》
+法国羽管键琴　Versilian Studios／Sam Gossner，VCSL · French Harpsichord（https://github.com/sgossner/VCSL/tree/master/Chordophones/Zithers/Harpsichord%2C%20French），CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/），保留真实拨弦起音与自然衰减。维奥尔琴、Traverso 历史长笛与巴松管　Musica Poetica 编整的 Collegium Musicum MIDI（https://musical-artifacts.com/artifacts/2759），CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。其中许多录音源自牛津大学 Bate Collection（https://www.bate.ox.ac.uk/soundfonts） 历史乐器音色计划。
+本版从真实采样重新测音、截取稳定音身、校音并匹配循环，再制作起落包络与短室内混响。统一采用 A = 415 Hz 与等分音程作为本次编配选择。历史地区、乐器与时期的音高和律制并不只有这一种。旧采样的有限技法与循环仍有局限，未加载商业古乐音源。MIDI 已写入 A415 调音，若换用已设 A415 的插件，应去掉 MIDI 静态弯音，避免重复降调。
+参考　库普兰《Les Moissonneurs》谱面（https://s9.imslp.org/files/imglnks/usimg/9/9d/IMSLP128588-WIMA.4029-Couperin_6eO_01_Les_Moissonneurs.pdf）。Hyperion · 第六组曲作品说明（https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67440）。参考曲与本作的具体长度、旋律和配器分别保留。
+图片　Christian Quest，Chateau de Versailles – Galerie des Glaces（https://commons.wikimedia.org/wiki/File:Chateau_de_Versailles_-_Galerie_des_Glaces.jpg）。Myrabella，镜厅空景参考（https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg）。两张实拍均为 CC BY-SA 3.0。AI 版清理游客及镜中倒影、校正透视并补全局部，沿用 CC BY-SA 3.0。
+空景参考照片  art/B2-ref.jpg
+
+B3  维也纳金色大厅《金厅流光》
+本版使用 VSCO 2 Community Edition（https://versilian-studios.com/vsco-community/） 的真实乐器采样　Versilian Studios／Sam Gossner，并致谢原库相关录音贡献者及 Ivy Audio／Simon Dalzell。CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。小提琴为独奏采样，末段轻叠小提琴组。大提琴使用小型大提琴组的弓奏与真实拨奏采样，圆号、长笛、单簧管为相应乐器录音。
+处理包括测音与校音、起音对齐、近邻移调、有限幅度均衡、衔接包络与混响。保留自然弓感、揉弦和气息。连奏感由采样衔接模拟，当前库没有为本曲加载专用真实连奏转音。空间为自制短厅堂混响，并非金色大厅的实测脉冲。保持五组配器，大提琴弓奏与拨奏在 MIDI 内可分开编辑。
+风格参考　《蓝色多瑙河》引子与圆舞曲配器谱例（https://www.orchplaymusic.com/system/scores/StraussJ_Danube_Intro-Walz1-2%281-109%29_ORCH-preview.pdf）。McGill · 维也纳圆舞曲节奏访谈（https://www.mcgill.ca/music/channels/news/maestro-alexis-hauser-things-viennese-interview-montreal-gazette-256643）。本作是原创五组缩编，未采用参考录音的旋律或音频片段。
+图片　Photo by CEphoto, Uwe Aranas，Vienna Austria Golden-Hall-of-Musikverein-01（https://commons.wikimedia.org/wiki/File:Vienna_Austria_Golden-Hall-of-Musikverein-01.jpg），CC BY-SA 3.0。AI 版清理临时花饰及设备、校正透视并补全部分遮挡，沿用相同许可，原图保留。
+
+C1  婆罗浮屠《回环之声》
+实际使用 Latent Sonorities（https://latentsonorities.org/resources/） 的真实录音。演奏 Bilawa Ade Respati。录音 Rabih Beaini。录音助理 Marcel。录音咨询 Rashad Becker。制作 Morgan Sully、Taïca Replansky、Jan Thedja。调律表　Khyam Allami。来源为 memeshift 的公开样本包页面（https://freesound.org/people/memeshift/packs/40343/）。本版采用公开 HQ MP3 预览，解码与处理后的 WAV 不等于原始无损录音。
+样本采用 CC BY-NC 4.0（署名、非商业）（https://creativecommons.org/licenses/by-nc/4.0/）。随音频分享时请保留署名、来源与此条件。处理包含起音对齐、超低频清理、响度平衡、Saron／Kempul 的调律适配、尾声止音及少量短室混响。空间效果并非建筑实测。实际共用 50 条录音，保留软面／木面、开放／止音等录音差异。有限的动态层与计算机止音仍有演奏局限。
+结构参考　Jeremy Montagu · The Javanese Gamelan Kyai Madu Laras（https://www.jeremymontagu.co.uk/GamelanHandbook.pdf）。调律依据 RBI Tuning Chart（https://docs.google.com/spreadsheets/d/1dgPVKmD2XahOhxRxDG76ylDtugnsc4mswpJDIPJDrc4/edit） 与选用样本的实测主模态。未加入 Kenong、Kendhang 或其他第七组乐器。
+照片　Panoramic views of Borobudur.jpg（https://commons.wikimedia.org/wiki/File:Panoramic_views_of_Borobudur.jpg），Commons 标示作者及原始来源未知、CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。AI 版清理游客、印刷纹理及色偏，保留原图供对照。图像含生成修补，用于展示。
+
+C2  风之宫《风窗七拍》
+西塔琴　chinpen · SitarCStrokes.wav（https://freesound.org/people/chinpen/sounds/42268/），CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。萨朗吉　Johnnydhol / The Dhol Foundation Archive · SARANGI 1.wav（https://freesound.org/people/Johnnydhol/sounds/170316/），CC BY 3.0。坦布拉　Sankalp Gulati（sankalp）· Acoustic Tanpura 4（https://freesound.org/people/sankalp/sounds/153263/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+塔布拉　ajaysm · tin stroke（https://freesound.org/people/ajaysm/sounds/171911/），CC BY 4.0。其余击法来自 mmiron（早期名 dio_333）· tabla bols（https://freesound.org/people/mmiron/packs/8162/），经 Sonic Pi（https://github.com/sonic-pi-net/sonic-pi/blob/dev/etc/samples/README.md） 收录的 CC0 FLAC。Dhin 用实际 Tin 与 Ge 同刻合成。以上作者不表示对本作认可或代言，请随分享保留署名。
+旋律与持续音使用公开 HQ MP3 预览，进行切片、校音、连续音高处理、循环衔接及轻量混响。24 位 WAV 是成品合成的无损导出，不能恢复源 MP3 已损失的信息。西塔琴的附加共鸣模型、萨朗吉的循环弓奏与 meend 属于本次模拟，尚不能等同于专业演奏者的真实连奏间隔和完整共鸣弦耦合。Sa/Re/Ga/Pa/Dha 的停驻频率采用本次选择的简单比值，不把它们宣称为印度音乐统一固定的律制。
+参考　Joep Bor · The Raga Guide（https://joepbor.com/the-raga-guide/）。George Howlett · Bhupali（https://ragajunglism.org/ragas/bhupali/）。Ancient Future · North Indian Talas（https://www.ancient-future.com/theka_mid.html）。这是约一分钟的原创 raga-inspired 器乐小品，不是完整传统 alap/gat 演出的复刻。
+图片　Chetan（Commons 用户 Tunnu），Hawa Mahal front view.JPG（https://commons.wikimedia.org/wiki/File:Hawa_Mahal_front_view.JPG），CC BY-SA 3.0。AI 版作游客、车辆、围栏清理及透视修正，含生成补全，沿用相同许可并保留原图。
+
+C3  蓝色清真寺《穹顶回旋》
+卡农　Barış Bozkurt · kanun_moderate_Chromatic_moreIsolated.mp3（https://freesound.org/people/barisbozkurt/sounds/211133/），CC0。乌德琴　hammondman · a2.wav（https://freesound.org/people/hammondman/sounds/172683/）、c3.wav（https://freesound.org/people/hammondman/sounds/172684/）、g2.wav（https://freesound.org/people/hammondman/sounds/172682/），CC0。小提琴　VSCO 2 Community Edition · Versilian Studios / Sam Gossner（https://versilian-studios.com/vsco-community/），CC0，使用真实 spiccato、tremolo、Arco Vib 录音。
+克门切　Neva Günaydın 演奏、ajaysm 录音，ussak_cesni_kemence.wav（https://freesound.org/people/ajaysm/sounds/194700/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本迪尔　Eren Ergen 演奏、Barış Bozkurt 发布，bendir_basicStrokes.wav（https://freesound.org/people/barisbozkurt/sounds/140291/），CC0 1.0（https://creativecommons.org/publicdomain/zero/1.0/）。原作者不表示对本作认可或代言。请随分享保留署名与修改说明。
+处理包含单音切片、起音对齐、测音校正、连续音高控制、弓奏片段衔接、止音、声像及少量短室混响。克门切原录音中的 Uşşak 旋律没有循环使用，只取单个弓音重写本曲。卡农、乌德、克门切和鼓来自公开 HQ MP3 预览，小提琴来自原始 WAV。24 位成品 WAV 不会恢复 MP3 源已损失的信息。连奏和部分装饰以音高曲线／包络模拟，尚不能等同于完整专业库的真实转音与卡农扳片操作。空间效果为自制短室，并非清真寺实测混响。
+参考　İsmail Hakkı Özkan · Şehnaz（https://islamansiklopedisi.org.tr/sehnaz）。Nîm-Sofyan（https://islamansiklopedisi.org.tr/nim-sofyan）。Ayar、Küçükdemirkesen、Algı · Göksel Baktagir 的 Sirto 与 Longa 分析（https://doi.org/10.31591/istem.1434385）。本作是以土耳其古典器乐舞曲为语汇的原创缩编。
+图片　Edal Anton Lefterov，SultanAhmetMosqueCourtyard.jpg（https://commons.wikimedia.org/wiki/File:SultanAhmetMosqueCourtyard.jpg），CC BY-SA 3.0。沿用此前用户选定的 AI 修图，含遮挡移除与生成补全，原图保留。图像衍生版本继续采用相同许可。
